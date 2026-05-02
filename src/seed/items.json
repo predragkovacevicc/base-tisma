@@ -1,0 +1,42 @@
+[
+    {
+        "_id": "298916fb-2f69-4362-8179-388ba459a290",
+        "name": "Test item",
+        "image": "https://i.pinimg.com/originals/85/37/a8/8537a8e7d46012facba5f8a619374af5.jpg",
+        "type": "shop_item",
+        "price": {
+            "softPrice": 100,
+            "hardPrice": 10
+        }
+    },
+    {
+        "_id": "de0f43ff-f443-46eb-93ed-be80059eaa32",
+        "name": "Apple",
+        "image": "https://i.pinimg.com/originals/85/37/a8/8537a8e7d46012facba5f8a619374af5.jpg",
+        "type": "shop_item",
+        "price": {
+            "softPrice": 100,
+            "hardPrice": 10
+        }
+    },
+    {
+        "_id": "fd8e77e0-21d5-4ac5-bbe3-b283ae4e58af",
+        "name": "Orange",
+        "image": "https://i.pinimg.com/originals/85/37/a8/8537a8e7d46012facba5f8a619374af5.jpg",
+        "type": "shop_item",
+        "price": {
+            "softPrice": 100,
+            "hardPrice": 10
+        }
+    },
+    {
+        "_id": "2b629f26-0456-4be1-893e-f4da37bd3f18",
+        "name": "Spin",
+        "image": "https://apps.shopifycdn.com/listing_images/5a836101fc7e01dd24d0b0cea472110c/icon/41b24c82abb2527bc59169800830adff.png",
+        "type": "spin",
+        "price": {
+            "softPrice": 0,
+            "hardPrice": 15
+        }
+    }
+]

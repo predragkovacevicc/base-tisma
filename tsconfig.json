@@ -1,0 +1,73 @@
+{
+  "compilerOptions": {
+    "baseUrl": "./",
+    "emitDecoratorMetadata": true,
+    "esModuleInterop": true,
+    "experimentalDecorators": true,
+    "importHelpers": true,
+    "module": "commonjs",
+    "outDir": "dist",
+    "removeComments": true,
+    "sourceMap": true,
+    "resolveJsonModule": true,
+    "strict": true,
+    "target": "es6",  
+    "moduleResolution": "node",
+    "paths": {
+      "@af/shared": [
+        "src/core/shared"
+      ],
+      "@af/models":[
+        "src/core/models"
+      ],
+      "@af/interfaces":[
+        "src/core/dataAccess/interfaces"
+      ],
+      "@af/enums": [
+        "src/core/enums"
+      ],
+      "@af/schemas": [
+        "src/core/dataAccess/schemas"
+      ],
+      "@af/repositories": [
+        "src/core/repositories"
+      ],
+      "@af/classes": [
+        "src/core/classes"
+      ],
+      "@af/controllers": [
+        "src/core/controllers"
+      ],
+      "@af/services": [
+        "src/core/services"
+      ],
+      "@af/routes": [
+        "src/core/routes"
+      ],
+      "@af/middleware": [
+        "src/core/middleware"
+      ],
+      "@af/config": [
+        "src/core/config"
+      ],
+      "@server": [
+        "src/Server"
+      ],
+      "@models": [
+        "src/models"
+      ],
+      "@seed": [
+        "src/seed"
+      ]
+    },
+    "types": [
+      "node"
+    ],
+    "typeRoots": [
+      "node_modules/@types"
+    ]
+  },
+  "include": [
+    "src/**/*.ts",
+  ]
+}

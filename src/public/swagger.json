@@ -1,0 +1,26 @@
+{
+    "openapi": "3.0.1",
+    "info": {
+      "title": "AFramework API with Generic Repository Pattern",
+      "description": "This project is used as a template for creation of casual mobile multiplayer games.",
+      "contact": {
+        "email": "aleksandar.tisma@marbleit.rs"
+      },
+      "version": "Alpha_0.0.1"
+    },
+    "servers": [
+      {
+        "url": "/api"
+      }
+    ],
+    "paths": {},
+    "components":{
+        "securitySchemes": {
+            "Bearer": {
+              "type": "apiKey",
+              "name": "Authorization",
+              "in": "header"
+            }
+        }
+    }
+}

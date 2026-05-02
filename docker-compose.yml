@@ -1,0 +1,23 @@
+version: '3'
+services:
+  redis:
+    image: redis
+    container_name: redis
+  nodejs:
+    container_name: aframework_${NODE_ENV}
+    env_file:
+      - ./env/${NODE_ENV}.env
+    build:
+      context: .
+      dockerfile: Dockerfile
+    expose:
+      - "${PORT}"
+    command: npm start
+    depends_on:
+      - redis
+    links:
+      - redis
+    environment:
+      - "VIRTUAL_HOST=api.${NODE_ENV}.aframework.marbleit.rs, www.api.${NODE_ENV}.aframework.marbleit.rs"
+      - "MONGO_PATH=mongodb://admin:admin@host.docker.internal:27017/aframework_${NODE_ENV}?authSource=admin"
+      - "REDIS_HOST=redis"

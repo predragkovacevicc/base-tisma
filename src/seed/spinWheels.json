@@ -1,0 +1,30 @@
+[
+    {
+        "_id": "823ae5bb-3615-466b-81bd-8369e7064d2c",
+        "name": "SpinWheel1",
+        "items": [
+            {
+                "_id": "de0f43ff-f443-46eb-93ed-be80059eaa32",
+                "chance": 80
+            },
+            {
+                "_id": "fd8e77e0-21d5-4ac5-bbe3-b283ae4e58af",
+                "chance": 20
+            }
+        ]
+    },
+    {
+        "_id": "823ae5bb-3615-466b-81bd-8369e7064d2e",
+        "name": "SpinWheel2",
+        "items": [
+            {
+                "_id": "de0f43ff-f443-46eb-93ed-be80059eaa32",
+                "chance": 80
+            },
+            {
+                "_id": "fd8e77e0-21d5-4ac5-bbe3-b283ae4e58af",
+                "chance": 20
+            }
+        ]
+    }
+]

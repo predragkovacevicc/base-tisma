@@ -1,0 +1,30 @@
+[
+    {
+        "_id": "bfb617e5-2803-4610-82b4-8bd2aa5fb56e",
+        "name": "standard",
+        "playerPercentage": 25,
+        "image": "https://fiverr-res.cloudinary.com/images/t_main1,q_auto,f_auto/gigs/117341802/original/ae070f1f1d880708e892274a40473c665b8f61e6/help-you-get-out-of-silver-and-bronze-in-league-of-legends.png",
+        "order": 4
+    },
+    {
+        "_id": "0c16fa40-8d5e-4ab3-bbb9-a059e703c6ac",
+        "name": "silver",
+        "playerPercentage": 40,
+        "image": "https://fiverr-res.cloudinary.com/images/t_main1,q_auto,f_auto/gigs/117341802/original/ae070f1f1d880708e892274a40473c665b8f61e6/help-you-get-out-of-silver-and-bronze-in-league-of-legends.png",
+        "order": 3
+    },
+    {
+        "_id": "82e2dfcc-661d-4647-8803-9587b8ba3c4f",
+        "name": "gold",
+        "playerPercentage": 30,
+        "image": "https://fiverr-res.cloudinary.com/images/t_main1,q_auto,f_auto/gigs/117341802/original/ae070f1f1d880708e892274a40473c665b8f61e6/help-you-get-out-of-silver-and-bronze-in-league-of-legends.png",
+        "order": 2
+    },
+    {
+        "_id": "10335b23-385d-4f19-89c2-00f6c06315d4",
+        "name": "platinum",
+        "playerPercentage": 5,
+        "image": "https://fiverr-res.cloudinary.com/images/t_main1,q_auto,f_auto/gigs/117341802/original/ae070f1f1d880708e892274a40473c665b8f61e6/help-you-get-out-of-silver-and-bronze-in-league-of-legends.png",
+        "order": 1
+    }
+]

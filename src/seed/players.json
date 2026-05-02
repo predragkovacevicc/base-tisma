@@ -1,0 +1,82 @@
+[
+    {
+        "_id": "5e1f9256-cd83-4aeb-9a43-9fdafe387096",
+        "googleId": "test",
+        "appleId": "test",
+        "username": "testuser",
+        "email": "testuser@marbleit.rs",
+        "inventory": [],
+        "wallet": {
+            "softCurrency": 10000,
+            "hardCurrency": 10000
+        },
+        "ranking": {
+            "points": 1500,
+            "league": "bfb617e5-2803-4610-82b4-8bd2aa5fb56e"
+        }
+    },
+    {
+        "_id": "3781cb22-dbd7-4254-bb8b-2e7ec48eabe2",
+        "googleId": "1",
+        "appleId": "1",
+        "username": "1",
+        "email": "1@marbleit.rs",
+        "inventory": [],
+        "wallet": {
+            "softCurrency": 10000,
+            "hardCurrency": 10000
+        },
+        "ranking": {
+            "points": 1500,
+            "league": "0c16fa40-8d5e-4ab3-bbb9-a059e703c6ac"
+        }
+    },
+    {
+        "_id": "361b30c1-64d4-4a18-a4ff-179eabe116ea",
+        "googleId": "2",
+        "appleId": "2",
+        "username": "2",
+        "email": "2@marbleit.rs",
+        "inventory": [],
+        "wallet": {
+            "softCurrency": 10000,
+            "hardCurrency": 10000
+        },
+        "ranking": {
+            "points": 1100,
+            "league": "bfb617e5-2803-4610-82b4-8bd2aa5fb56e"
+        }
+    },
+    {
+        "_id": "fa2ba986-0c06-4cdf-8cc7-2d1a3626deba",
+        "googleId": "3",
+        "appleId": "3",
+        "username": "3",
+        "email": "3@marbleit.rs",
+        "inventory": [],
+        "wallet": {
+            "softCurrency": 10000,
+            "hardCurrency": 10000
+        },
+        "ranking": {
+            "points": 1850,
+            "league": "bfb617e5-2803-4610-82b4-8bd2aa5fb56e"
+        }
+    },
+    {
+        "_id": "9f2e0849-0f5f-45bc-9454-4fb2a6e4b169",
+        "googleId": "4",
+        "appleId": "4",
+        "username": "4",
+        "email": "4@marbleit.rs",
+        "inventory": [],
+        "wallet": {
+            "softCurrency": 10000,
+            "hardCurrency": 10000
+        },
+        "ranking": {
+            "points": 2015,
+            "league": "bfb617e5-2803-4610-82b4-8bd2aa5fb56e"
+        }
+    }
+]
